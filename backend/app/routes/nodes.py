@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 
 from flask import Blueprint, request, jsonify
 from app import db
-from models import ServerNode, UserSettings
+from app.models import ServerNode, UserSettings
 
 nodes_bp = Blueprint('nodes', __name__)
 

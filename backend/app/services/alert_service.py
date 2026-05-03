@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 
 from datetime import datetime
 from app import db
-from models import Alert, UserSettings, MetricData
+from app.models import Alert, UserSettings, MetricData
 
 class AlertService:
     @staticmethod

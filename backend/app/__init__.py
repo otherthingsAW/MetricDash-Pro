@@ -16,7 +16,7 @@ def create_app(config_name='default'):
     CORS(app)
     db.init_app(app)
     
-    from routes import nodes_bp, settings_bp, metrics_bp
+    from app.routes import nodes_bp, settings_bp, metrics_bp
     app.register_blueprint(nodes_bp, url_prefix='/api/nodes')
     app.register_blueprint(settings_bp, url_prefix='/api/settings')
     app.register_blueprint(metrics_bp, url_prefix='/api/metrics')

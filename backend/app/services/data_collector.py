@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 import psutil
 from datetime import datetime
 from app import db
-from models import MetricData, ServerNode
+from app.models import MetricData, ServerNode
 
 class DataCollector:
     @staticmethod
