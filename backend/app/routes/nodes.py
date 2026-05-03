@@ -1,6 +1,10 @@
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from flask import Blueprint, request, jsonify
-from backend.app import db
-from backend.app.models import ServerNode, UserSettings
+from app import db
+from models import ServerNode, UserSettings
 
 nodes_bp = Blueprint('nodes', __name__)
 

@@ -1,5 +1,5 @@
 import pytest
-from backend.app.services.data_collector import aggregate_metrics
+from app.services.data_collector import aggregate_metrics
 
 class TestAggregateMetrics:
     

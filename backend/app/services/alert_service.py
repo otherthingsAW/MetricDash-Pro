@@ -1,6 +1,10 @@
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from datetime import datetime
-from backend.app import db
-from backend.app.models import Alert, UserSettings, MetricData
+from app import db
+from models import Alert, UserSettings, MetricData
 
 class AlertService:
     @staticmethod

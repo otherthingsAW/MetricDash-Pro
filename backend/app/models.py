@@ -1,5 +1,9 @@
+import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from datetime import datetime
-from backend.app import db
+from app import db
 
 class ServerNode(db.Model):
     id = db.Column(db.Integer, primary_key=True)

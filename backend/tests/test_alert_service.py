@@ -1,6 +1,6 @@
 import pytest
 from datetime import datetime
-from backend.app.services.alert_service import should_trigger_alert, AlertService
+from app.services.alert_service import should_trigger_alert, AlertService
 
 class TestShouldTriggerAlert:
     

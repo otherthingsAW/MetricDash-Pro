@@ -1,5 +1,8 @@
 import os
-from backend.app import create_app, db
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from app import create_app, db
 
 app = create_app(os.environ.get('FLASK_ENV', 'development'))
 
